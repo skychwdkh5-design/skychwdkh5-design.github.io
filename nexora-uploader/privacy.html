@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy - NEXORA Uploader</title><meta name="description" content="NEXORA Uploader: the private tool that uploads NEXORA's own videos to its own YouTube channel.">
+<style>
+:root{--bg:#f7f8fa;--fg:#14181f;--muted:#5a6270;--line:#dde1e7;--accent:#b8860b}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1217;--fg:#e8ebf0;--muted:#9aa3b2;--line:#252b35;--accent:#f0c040}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 20px 64px}
+header{border-bottom:1px solid var(--line);margin-bottom:28px;padding-bottom:16px}
+.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--accent)}
+nav a{color:var(--muted);margin-right:16px;text-decoration:none;font-size:14px}nav a:hover{color:var(--fg)}
+h1{font-size:30px;line-height:1.2;margin:8px 0 4px}h2{font-size:20px;margin-top:32px}
+.meta{color:var(--muted);font-size:14px}code{font-size:14px;background:var(--line);padding:1px 5px;border-radius:4px;word-break:break-word}
+li{margin:4px 0}a{color:inherit}footer{margin-top:48px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:14px}
+</style></head><body><main>
+<header><div class="brand">NEX<span>O</span>RA Uploader</div>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></header>
+
+<h1>Privacy Policy</h1>
+<p class="meta">Effective 24 October 2026. Applies to NEXORA Uploader only.</p>
+<h2>Who uses it</h2>
+<p>NEXORA Uploader is used only by the owner of the NEXORA YouTube channel, for that channel. It does not collect data
+from viewers, visitors or any other person. This website has no cookies, no analytics and no forms.</p>
+<h2>Google and YouTube data the tool accesses</h2>
+<p>With the owner's permission (<code>youtube.force-ssl</code> scope), through the YouTube Data API, the tool:</p>
+<ul>
+<li>reads the authorized channel's ID, title, custom URL, link status and uploads-playlist ID, to check that it is working on the NEXORA channel;</li>
+<li>lists the video IDs in that channel's uploads playlist and reads their tags, to find an upload it already made and avoid duplicates;</li>
+<li>reads, for videos it uploaded, their upload, privacy and processing status, HD flag and source video size;</li>
+<li>uploads new videos (always as private), sets their thumbnails and uploads subtitle files;</li>
+<li>changes the privacy status of one of its own uploads only after the owner has approved that specific video and version.</li>
+</ul>
+<p>It does not access comments, analytics, subscribers, messages, payments or any data about other users.</p>
+<h2>What is stored, where, and for how long</h2>
+<ul>
+<li><strong>Credentials</strong> (OAuth client ID, client secret and refresh token) are stored only as encrypted secrets of the owner's private GitHub repository. They are not written to files or logs; the tool removes them from any error text.</li>
+<li><strong>A publishing record</strong> in that private repository lists, for each upload: the video ID, the time of each step, the channel title and ID, and the status values YouTube reported. It exists so that re-running the tool never uploads the same video twice. The owner can delete it at any time.</li>
+<li>Short-lived access tokens are kept in memory only for the duration of a run.</li>
+</ul>
+<h2>Sharing</h2>
+<p>Data is not sold, shared or used for advertising. It is sent only to Google/YouTube (to perform the actions above) and
+processed on GitHub's infrastructure, where the job runs. NEXORA Uploader's use and transfer of information received from
+Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements.</p>
+<h2>Google and YouTube policies</h2>
+<p>By using YouTube through this tool, the owner is bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2>Revoking access and deleting data</h2>
+<ul>
+<li>Revoke the tool's access at any time: <a href="https://security.google.com/settings/security/permissions">Google Account security settings</a>.</li>
+<li>Delete the three repository secrets to remove the stored credentials, and delete the publishing record file to remove stored video IDs and statuses.</li>
+</ul>
+<h2>Changes and contact</h2>
+<p>Changes to this policy are published on this page with a new effective date. Contact: the NEXORA channel owner via
+<a href="https://github.com/skychwdkh5-design">github.com/skychwdkh5-design</a>.</p>
+
+<footer>NEXORA Uploader uses YouTube API Services. <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> ·
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a></footer>
+</main></body></html>
